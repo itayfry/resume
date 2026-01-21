@@ -1,0 +1,9 @@
+{
+  "name": "itay-friedman-resume",
+  "version": "1.0.0",
+  "description": "Personal resume site for Itay Friedman",
+  "scripts": {
+    "dev": "npx serve public",
+    "build": "echo 'Static site - no build needed'"
+  }
+}
